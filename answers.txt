@@ -18,7 +18,7 @@ Response:
 Task 2 - Login
 
 POST http://localhost:8080/login
-Status: 200 Created
+Status: 200 OK
 
 Response:
 
@@ -45,9 +45,26 @@ Response:
   "exp": 1797991582
 }
 
-Task 4 - Login
+Task 4 - Created sneaker
 
 POST http://localhost:8080/sneakers
-Status: 200 Created
+Status: 201 Created
+
+Response:
+
+{
+	"sneakerId": 13,
+	"brand": "Jordan",
+	"model": "Air Jordan 1",
+	"price": 0.00,
+	"releaseYear": 2026,
+	"limitedEdition": false
+}
+
+Problem:
+
+No guest should not be able to create a new sneaker.
+
+Task 5 - Access rule
 
 Response:
