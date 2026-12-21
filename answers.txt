@@ -1,0 +1,53 @@
+Task 1 - Register a User
+
+POST http://localhost:8080/register
+Status: 201 Created
+
+Response:
+
+{
+	"id": 1,
+	"username": "Maalik",
+	"authorities": [
+		{
+			"name": "ROLE_USER"
+		}
+	]
+}
+
+Task 2 - Login
+
+POST http://localhost:8080/login
+Status: 200 Created
+
+Response:
+
+{
+	"token": eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJNYWFsaWsiLCJhdXRoIjoiUk9MRV9VU0VSLEZBQ1RPUl9QQVNTV09SRCIsImV4cCI6MTc5Nzk5MTU4Mn0.GzVp8L0TmbKLEM3lto_1mVWlAacvLrbMK8u22RZN1Xc6KnbkxqtFI8On8Iu-pvwBcvQZ-v4dI2ANzL88Qon82g,
+	"user": {
+		"id": 1,
+		"username": "Maalik",
+		"authorities": [
+			{
+				"name": "ROLE_USER"
+			}
+		]
+	}
+}
+
+Task 3 - JWT Token
+
+Response:
+
+{
+  "sub": "Maalik",
+  "auth": "ROLE_USER,FACTOR_PASSWORD",
+  "exp": 1797991582
+}
+
+Task 4 - Login
+
+POST http://localhost:8080/sneakers
+Status: 200 Created
+
+Response:
